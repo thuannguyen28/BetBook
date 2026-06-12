@@ -72,3 +72,9 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Temporary logs and screenshots
+emulator_screenshot.png
+build_log.txt
+*.zip
+
